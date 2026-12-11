@@ -1,0 +1,1 @@
+Dynamic programming remembers overlapping subproblems with a memo table. It can solve knapsack and edit distance problems.

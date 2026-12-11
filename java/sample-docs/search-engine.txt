@@ -1,0 +1,1 @@
+A search engine uses an inverted index to retrieve document postings quickly. BM25 ranks documents by term frequency, rare terms and document length.

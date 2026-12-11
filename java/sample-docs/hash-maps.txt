@@ -1,0 +1,1 @@
+A hash map maps keys to values. The inverted index maps each token to a postings list.

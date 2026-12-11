@@ -1,0 +1,11 @@
+{
+  "documents": 5000,
+  "matched": 2,
+  "indexBuildMs": 64.167,
+  "indexedQueryMedianMs": 0.07,
+  "linearScanMedianMs": 14.619,
+  "postingsVisited": 142,
+  "linearDocumentsScanned": 5000,
+  "iterations": 20,
+  "note": "Synthetic corpus; prebuilt index query includes BM25 ranking and snippets; baseline scans/tokenizes all documents for matching IDs only. Not a production latency claim."
+}
