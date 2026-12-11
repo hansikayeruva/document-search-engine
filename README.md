@@ -1,5 +1,7 @@
 # IndexLab — Intelligent Document Search
 
+**[Try the live demo](https://indexlab-document-search.sudhakar-yer-5227.chatgpt.site/)**
+
 IndexLab is a full-stack, explainable information retrieval application. It demonstrates how a search engine indexes unstructured text, retrieves candidate documents, scores their relevance and explains the ranking.
 
 The hosted demo is based on twelve synthetic software engineering and research documents. It accepts non-sensitive plain text and Markdown files or typed text. Users can explore all-term and any-term retrieval, exact phrases, collection filters, and per-term BM25 score contributions.
