@@ -1,12 +1,14 @@
 # IndexLab — Intelligent Document Search
 
-**[Try the live demo](https://hansika-indexlab.sudhakar-yer-5227.chatgpt.site/)**
+**[Try the live demo](https://hansikayeruva.github.io/indexlab/)**
 
 IndexLab is a full-stack, explainable information retrieval application. It demonstrates how a search engine indexes unstructured text, retrieves candidate documents, scores their relevance and explains the ranking.
 
 The hosted demo is based on twelve synthetic software engineering and research documents. It accepts non-sensitive plain text and Markdown files or typed text. Users can explore all-term and any-term retrieval, exact phrases, collection filters, and per-term BM25 score contributions.
 
-## Architecture
+The GitHub Pages demo runs the TypeScript retrieval engine locally in the browser. The full-stack API and Java reference engine remain available in this repository.
+
+## Full-stack architecture
 
 ```mermaid
 flowchart LR
@@ -22,8 +24,8 @@ flowchart LR
 - **Web UI:** React, TypeScript, responsive CSS.
 - **Web search API:** Next.js-compatible route handler using an in-memory inverted index, Unicode tokenization, Boolean candidate retrieval and BM25.
 - **Java reference engine:** independently runnable Java 21 command-line implementation of the same core retrieval and BM25 concepts; uses HashMap-based postings and frequency counts.
-- **Persistence:** documents saved in browser localStorage. Search requests send the current document corpus to the stateless server; server code does not retain document records. Use synthetic or non-sensitive text.
-- **Limits:** the web demo intentionally rebuilds the index per request, supports at most 60 documents, 12,000 characters per document and 220,000 characters total. Plain-text/Markdown only; no PDF extraction, semantic embeddings or LLM.
+- **Persistence:** documents saved in browser localStorage. In the full-stack implementation, search requests send the current document corpus to a stateless server; server code does not retain document records. In the GitHub Pages demo, search runs locally without an API request. Use synthetic or non-sensitive text.
+- **Limits:** the web demo intentionally rebuilds the index per query, supports at most 60 documents, 12,000 characters per document and 220,000 characters total. Plain-text/Markdown only; no PDF extraction, semantic embeddings or LLM.
 
 ## Run locally
 
@@ -38,7 +40,7 @@ npm run build
 npm run typecheck
 ```
 
-Open http://localhost:3000. The hosted Site runs the same React/TypeScript/API source on Vinext; the portable repository uses Next.js.
+Open http://localhost:3000. This full-stack repository uses Next.js. The GitHub Pages demo uses a browser-only build of the same React/TypeScript search engine.
 
 ### Java reference implementation
 
